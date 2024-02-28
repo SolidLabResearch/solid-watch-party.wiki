@@ -54,8 +54,8 @@ This backend setup is a critical part of the `solid-watchparty` project, enablin
 
 The data for **solid-watchparty** is modelled in the following way:
 
+![data-layout](https://github.com/SolidLabResearch/solid-watch-party/assets/37975937/4005aa62-95b8-4f67-900d-e01ae0ba587d)
 
-![data-layout](uploads/4cede01d766065d0427af0ac818a7052/data-layout.png)
 Some points regarding this layout:
 1. The creator of a watchparty stores all relevant information in his own pod, namely the *Host Pod*. If this creator also participates int the party, he himself also becomes an attendee.
 2. At the moment specific storage locations are used, a user cannot yet modify these locations.
@@ -67,13 +67,6 @@ Some points regarding this layout:
     ```
     {pod-url}/watchparty/myRooms/{room-name}{creation-date}
     ```
-
-*:warning: This layout is still very much in evolution, especially the `Room`, `Watching Event` and `Movie` structures.*
-
-### Modelling with existing onthologies
-For modelling this with existing onthologies, we exclusively make use of [schema.org](https://schema.org). This modelling is done in the following way:
-![data-layout-schema](uploads/90da9d87f9954b7f415fbf27fe209ee3/data-layout-schema.png)
-Note that this is a one-to-one mapping to our preferred data layout.
 
 ## Project Structure and Naming Conventions
 
