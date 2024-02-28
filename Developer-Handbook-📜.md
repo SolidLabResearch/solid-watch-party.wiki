@@ -52,7 +52,7 @@ This backend setup is a critical part of the `solid-watchparty` project, enablin
 
 The data for **solid-watchparty** is modelled in the following way:
 
-![data-layout](https://github.com/SolidLabResearch/solid-watch-party/assets/37975937/4005aa62-95b8-4f67-900d-e01ae0ba587d)
+![image](https://github.com/SolidLabResearch/solid-watch-party/assets/37975937/acf6fc2e-30fd-452d-971f-6327241b47cf)
 
 Some points regarding this layout:
 1. The creator of a watchparty stores all relevant information in his own pod, namely the *Host Pod*. If this creator also participates int the party, he himself also becomes an attendee.
