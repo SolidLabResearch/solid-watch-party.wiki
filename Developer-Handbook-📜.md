@@ -96,7 +96,7 @@ The `Solid Watchparty` project is meticulously organized with a clear and consis
 - **Public Assets** (`public/`):
   - For publicly accessible assets.
 
-## Naming Conventions Summary
+### Naming Conventions Summary
 
 - **JavaScript and JSX Files**:
   - React components and Pages in PascalCase (`App.jsx`), project-specific components prefixed with `SW` (`SWLoginButton.jsx`), and other JS files in camelCase (`config.js`).
