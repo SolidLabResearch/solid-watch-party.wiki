@@ -2,6 +2,8 @@
 
 1. The Inrupt Client library seemed promising at first but proved rather tedious. The project turned away from them for managing resources and switched to using simple fetches for PATCH requests and query engines for retrieving resources. They did prove useful for managing permissions on resources.
 
+2. More developer friendly libraries for granting permissions could be useful.
+
 ## Query Engines
 
 ### General
