@@ -60,14 +60,17 @@ Some points regarding this layout:
     ```
     {pod-url}/watchparty/myMessages/MSG{room-url}
     ```
-    - `Room` and `Watching Event` are stored in the host pod under (single file per watchparty):
+    - `Room` and `Watching Event` are stored in the host pod under (one directory per watchparty):
     ```
-    {pod-url}/watchparty/myRooms/{room-name}{creation-date}
+    {pod-url}/watchparty/myRooms/{room-name}{creation-date}/room
     ```
+   - Registrations for a room are saved under:
+   ```
+   {pod-url}/watchparty/myRooms/{room-name}{creation-date}/register
+   ```
+
 
 ## Project Structure and Naming Conventions
-
-The `Solid Watchparty` project is meticulously organized with a clear and consistent naming convention to enhance code readability and maintainability:
 
 ### Directory overview
 
