@@ -7,6 +7,10 @@ This guide introduces the Solid Watchparty project, a platform for shared media 
    ```
    git clone https://gitlab.ilabt.imec.be/maavdnbr/watch-party.git
    ```
+2. **Navigate to directory**
+   ```
+   cd watchparty/solid-watchparty/
+   ```
 2. **Install Dependencies**
    ```
    npm install
@@ -18,8 +22,6 @@ This guide introduces the Solid Watchparty project, a platform for shared media 
 ### Backend
 It is recommended to use the **Community Solid Server (CSS)** as backend while developing.
 More information is available on the [css github page](https://github.com/CommunitySolidServer/CommunitySolidServer).
-
-:warning: *At the moment the css must be ran in unsafe mode as not all privacy features are implemented yet!*
 
 ## Technology Stack
 
