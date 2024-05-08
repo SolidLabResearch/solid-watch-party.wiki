@@ -22,4 +22,6 @@
 
 ## Other
 
-It might be useful to standardize the layout of a pod into having some basic folders such as /Documents, /Applications, /temp, /libraries, ... like an operating system has. The watchparty data could then be contained in /Applications/watchparties/ for example. This might go against the idea of having multiple people develop a frontend for the same data however.
+1. It might be useful to standardize the layout of a pod into having some basic folders such as /Documents, /Applications, /temp, /libraries, ... like an operating system has. The watchparty data could then be contained in /Applications/watchparties/ for example. This might go against the idea of having multiple people develop a frontend for the same data however.
+
+2. Recently I explored using HTMX, in relation to this, it might be worth exploring some ideas where the solid pods don't answer with json but answer with already compiled html. The application can than just place this html in the webpage. This would require storing templates for the data on the pod.
