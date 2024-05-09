@@ -1,3 +1,6 @@
+
+## solid-watch-party wiki
+
 [Home](https://github.com/SolidLabResearch/solid-watch-party/wiki)
 
 #### Development Documentation
@@ -9,3 +12,4 @@
 #### Other documentation
 
 [Findings during solid development](https://github.com/SolidLabResearch/solid-watch-party/wiki/Findings-during-solid-development)
+
