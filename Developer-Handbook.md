@@ -33,9 +33,10 @@ The backend architecture is decentralized, using [SOLID](https://solidproject.or
 
 ## Data layout
 
-The data for **solid-watchparty** is modelled in the following way:
+The datalayout (v1.3.0) is modelled in the following way:
+![image](https://github.com/SolidLabResearch/solid-watch-party/assets/37975937/82801d2d-e22b-4ea2-94b9-d42e4fdd0b75)
+The code snippet for generating this layout can be found [here](datalayout‐v1.3.0).
 
-![image](https://github.com/SolidLabResearch/solid-watch-party/assets/37975937/a05fa228-07ba-45fb-b8a4-50dfe0d96047)
 Some points regarding this layout:
 1. The creator of a watchparty stores all relevant information in his own pod, namely the *Host Pod*. If this creator also participates int the party, he himself also becomes an attendee.
 2. At the moment specific storage locations are used, a user cannot yet modify these locations.
