@@ -29,7 +29,7 @@ More information is available on the [css github page](https://github.com/Commun
 The frontend is built with [React](https://react.dev/) as framework, [Tailwind](https://tailwindcss.com/) for styling purposes, and [Vite](https://vitejs.dev/) for frontend tooling.
 
 ### Backend Technologies
-The backend architecture is decentralized, using [SOLID](https://solidproject.org/) Pods, [SPARQL](https://www.w3.org/TR/sparql11-query/) queries and query engines such as [Communica](https://comunica.dev/docs/query/) and [Incremunica](https://www.npmjs.com/package/@incremunica/query-sparql-incremental).
+The backend architecture is decentralized, using [SOLID](https://solidproject.org/) Pods, [SPARQL](https://www.w3.org/TR/sparql11-query/) queries and query engines such as [Communica](https://comunica.dev/docs/query/) and [Incremunica](https://www.npmjs.com/package/@incremunica/query-sparql-incremental). [Inrupt Client Libs](https://docs.inrupt.com/developer-tools/javascript/client-libraries/) are used for authentication, session management and permission management.
 
 ## Data layout
 
