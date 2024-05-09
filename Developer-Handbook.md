@@ -1,4 +1,4 @@
-This guide introduces the Solid Watchparty project, a platform for shared media viewing experiences online. It emphasizes decentralized data management using SOLID Pods and Incremunica aggregators for enhanced privacy and scalability. The project is built with React, TailwindCSS, and Vite. This document covers the project's structure, technologies, and development guidelines.
+This guide introduces the Solid Watchparty project, a platform for shared media viewing experiences online. This document covers the project's structure, technologies, and development guidelines.
 
 ## Getting Started
 
