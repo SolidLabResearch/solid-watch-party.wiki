@@ -1,5 +1,9 @@
 Here you can find all our documentation.
 
+## Vision for the project
+
+...
+
 ## Wiki Overview
 ### Development Documentation
 | Page | Page contents |
