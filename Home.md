@@ -4,7 +4,7 @@ Here you can find all our documentation.
 
 ...
 
-## Where does the project fit in with the SOLID initiative
+## Where does the project fit in with the SOLID initiative?
 
 ..
 
