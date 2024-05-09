@@ -1,5 +1,5 @@
 
-## solid-watch-party wiki
+### Solid WatchParty Wiki
 
 [Home](https://github.com/SolidLabResearch/solid-watch-party/wiki)
 
