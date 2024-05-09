@@ -1,12 +1,13 @@
 Here you can find all our documentation.
 
-## Development Documentation
+## Wiki Overview
+### Development Documentation
 | Page | Page contents |
 |-|-|
 | [Developer Handbook](https://github.com/SolidLabResearch/solid-watch-party/wiki/Developer-Handbook) | All developer documentation related to the project setup. This includes the tech stack, backend data-layout and storage conventions, folder structure and naming conventions.
 | [Git strategy and overview](https://github.com/SolidLabResearch/solid-watch-party/wiki/Git-strategy-and-overview) | All git and github related conventions and systems. This includes branching strategy, documentation of relevant branches and naming conventions for branches and commits.
 
-## Other documentation
+### Other documentation
 
 | Page | Page contents |
 |-|-|
