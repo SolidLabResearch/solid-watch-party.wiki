@@ -26,8 +26,7 @@ More information is available on the [css github page](https://github.com/Commun
 ## Technology Stack
 
 ### Frontend Technologies
-The frontend architecture for creating the interface uses a straight-forward, modern technology stack.
-- The project utilizes [React](https://react.dev/) as framework, [Tailwind](https://tailwindcss.com/) for styling purposes, and [Vite](https://vitejs.dev/) for frontend tooling.
+The frontend is built with [React](https://react.dev/) as framework, [Tailwind](https://tailwindcss.com/) for styling purposes, and [Vite](https://vitejs.dev/) for frontend tooling.
 
 ### Backend Technologies
 The backend architecture is decentralized, using [SOLID](https://solidproject.org/) Pods, [SPARQL](https://www.w3.org/TR/sparql11-query/) queries and query engines such as [Communica](https://comunica.dev/docs/query/) and [Incremunica](https://www.npmjs.com/package/@incremunica/query-sparql-incremental).
@@ -44,15 +43,14 @@ Some points regarding this layout:
     ```
     {pod-url}/watchparty/myMessages/MSG{room-url}
     ```
-    - `Room` and `Watching Event` are stored in the host pod under (one directory per watchparty):
+    - `Room`, `Watching Event`, `ControlAction` are stored in the host pod under:
     ```
-    {pod-url}/watchparty/myRooms/{room-name}{creation-date}/room
+    {pod-url}/watchparty/myRooms/{original-room-name}{creation-date}/room
     ```
-   - Registrations for a room are saved under:
+   - `RegisterAction` for a room are saved under:
    ```
-   {pod-url}/watchparty/myRooms/{room-name}{creation-date}/register
+   {pod-url}/watchparty/myRooms/{original-room-name}{creation-date}/register
    ```
-
 
 ## Project Structure and Naming Conventions
 
