@@ -1,11 +1,11 @@
-This guide introduces the Solid Watchparty project, a platform for shared media viewing experiences online. It emphasizes decentralized data management using SOLID Pods and Incremunica aggregators for enhanced privacy and scalability. Built with React, TailwindCSS, and Vite, the project aims for a responsive and user-centric interface. This document covers the project's structure, technologies, and development guidelines, serving as a key resource for contributors and developers.
+This guide introduces the Solid Watchparty project, a platform for shared media viewing experiences online. It emphasizes decentralized data management using SOLID Pods and Incremunica aggregators for enhanced privacy and scalability. The project is built with React, TailwindCSS, and Vite. This document covers the project's structure, technologies, and development guidelines.
 
 ## Getting Started
 
 ### Frontend
 1. **Clone the Repository**
    ```
-   git clone https://gitlab.ilabt.imec.be/maavdnbr/watch-party.git
+   git clone git@github.com:SolidLabResearch/solid-watch-party.git
    ```
 2. **Navigate to directory**
    ```
@@ -25,30 +25,12 @@ More information is available on the [css github page](https://github.com/Commun
 
 ## Technology Stack
 
-Our technology stack consists out of two parts: frontend technologies and backend technologies.
-
 ### Frontend Technologies
 The frontend architecture for creating the interface uses a straight-forward, modern technology stack.
-- The project utilizes **React** for as UI framework, **TailwindCSS** for styling purposes, and **Vite** for frontend tooling.
-- It’s structured to promote modular development and ease of component reuse.
+- The project utilizes [React](https://react.dev/) as framework, [Tailwind](https://tailwindcss.com/) for styling purposes, and [Vite](https://vitejs.dev/) for frontend tooling.
 
 ### Backend Technologies
-The backend architecture is decentralized, leveraging SOLID Pods and Incremunica aggregators. The technologies we use to accomplish this are the following:
-
-- **SOLID Pods Integration**: SOLID Pods represent the backbone of our data storage strategy. These user-controlled storage spaces allow for a high degree of personal data management and privacy. Each user's data is stored in their respective Pod, which the application accesses as needed. This approach aligns with modern data privacy standards, granting users full control over their data.
-
-- **Incremunica Aggregators**: To efficiently manage and process data from the decentralized SOLID Pods, the project utilizes Incremunica aggregators. These tools are adept at pulling together data from various Pods, enabling effective data processing and aggregation. This is particularly crucial for features that require real-time data handling or involve complex data queries.
-
-- **Inrupt Client Libraries**: The Inrupt Client Libraries in the solid-watchparty project simplify interactions with SOLID Pods, providing easy-to-use APIs for accessing and managing decentralized data. This ensures secure, efficient communication with user data stores, crucial for the project's privacy-focused, decentralized architecture.
-
-Important Considerations concerning the decentralized nature:
-- **Decentralized Architecture Benefits**: By adopting this decentralized backend model, `solid-watchparty` enhances user privacy, data security, and overall application resilience. It moves away from traditional centralized data storage systems, reducing risks associated with single points of failure and data breaches.
-
-- **Development Considerations**: When developing new features or maintaining existing ones, it's important for developers to understand and embrace this decentralized nature. This includes ensuring that interactions with SOLID Pods and Incremunica aggregators are optimized for performance, security, and compatibility with the decentralized structure.
-
-- **Future Scalability and Performance**: The decentralized nature of the backend not only supports current operational requirements but also lays the foundation for scalable future enhancements. As the user base grows and data interactions become more complex, this architecture will allow for scalable expansions without compromising on performance or user privacy.
-
-This backend setup is a critical part of the `solid-watchparty` project, enabling it to handle data in a way that is both user-centric and efficient. Developers should keep this decentralized architecture in mind to ensure that the application remains robust, secure, and true to its privacy-focused ethos.
+The backend architecture is decentralized, using [SOLID](https://solidproject.org/) Pods, [SPARQL](https://www.w3.org/TR/sparql11-query/) queries and query engines such as [Communica](https://comunica.dev/docs/query/) and [Incremunica](https://www.npmjs.com/package/@incremunica/query-sparql-incremental).
 
 ## Data layout
 
