@@ -2,7 +2,7 @@ Here you can find all our documentation.
 
 ## Vision for the project
 
-...
+The purpose of this project is twofold. On the hand, it provides an application on which new developments in the SOLID/linked-data initiative can be tested. On the other hand, it provides a platform on which user testing can be performed to get more insights into how users experience the SOLID platform and its pros and cons.
 
 ## Wiki Overview
 ### Development Documentation
