@@ -1,5 +1,3 @@
-Here you can find all our documentation.
-
 ## What is the Solid Watchparty?
 
 The solid watchparty is a webapplication where users can view movies together. A user can create a room and share this room via the link with other users. In this room users can then start new movies and chat with each other. A key characteristic of the platfrom is that user data is decentralized. User messages, for example, are store in the user's own pod. 
