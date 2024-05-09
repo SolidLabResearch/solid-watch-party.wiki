@@ -1,6 +1,10 @@
 Here you can find all our documentation.
 
-## Vision for the project
+## What is the Solid Watchparty?
+
+The solid watchparty is a webapplication where users can view movies together. A user can create a room and share this room via the link with other users. In this room users can then start new movies and chat with each other. A key characteristic of the platfrom is that user data is decentralized. User messages, for example, are store in the user's own pod. 
+
+## Purpose of the project
 
 The purpose of this project is twofold. On the hand, it provides an application on which new developments in the SOLID/linked-data initiative can be tested. On the other hand, it provides a platform on which user testing can be performed to get more insights into how users experience the SOLID platform and its pros and cons.
 
