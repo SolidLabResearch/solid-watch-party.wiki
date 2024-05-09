@@ -4,10 +4,6 @@ Here you can find all our documentation.
 
 ...
 
-## Where does the project fit in with the SOLID initiative?
-
-..
-
 ## Wiki Overview
 ### Development Documentation
 | Page | Page contents |
